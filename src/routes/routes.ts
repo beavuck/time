@@ -2,7 +2,8 @@
 /* eslint-disable */
 // WARNING: This file was auto-generated with tsoa. Please do not modify it. Re-run tsoa to re-generate this file: https://github.com/lukeautry/tsoa
 import type {TsoaRoute} from '@tsoa/runtime'
-import {fetchMiddlewares, ExpressTemplateService} from '@tsoa/runtime'
+import {fetchMiddlewares} from '@tsoa/runtime'
+import {ExpressTemplateService} from '@tsoa/runtime/express'
 // WARNING: This file was auto-generated with tsoa. Please do not modify it. Re-run tsoa to re-generate this file: https://github.com/lukeautry/tsoa
 import {NowController} from './../controllers/nowController'
 import type {Request as ExRequest, Response as ExResponse, RequestHandler, Router} from 'express'
@@ -43,7 +44,7 @@ export function RegisterRoutes(app: Router) {
 
       let validatedArgs: any[] = []
       try {
-        validatedArgs = templateService.getValidatedArgs({args: argsNowController_getNow, request, response})
+        validatedArgs = templateService.getValidatedArgs({args: argsNowController_getNow, request, response, next})
 
         const controller = new NowController()
 
