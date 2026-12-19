@@ -1,6 +1,6 @@
 {
   "name": "beavuck-time",
-  "version": "3.4.8",
+  "version": "3.4.9",
   "description": "Get time in ISO format, in UTC timezone, from a simple, lightweight node server",
   "keywords": [
     "time",
