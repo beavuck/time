@@ -5,7 +5,7 @@ WORKDIR /usr/src/app
 COPY package*.json tsconfig.json tsoa.json ./
 COPY src ./src
 
-RUN npm run safe-install:ci && npm run build
+RUN npm run safe-install:ci && npm run build && npm prune --omit=dev --ignore-scripts
 
 FROM dhi.io/node:26-alpine3.24
 
