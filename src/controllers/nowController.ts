@@ -1,6 +1,6 @@
 // src/controllers/nowController.ts
 
-import {Controller, Get, OperationId, Route, Tags} from 'tsoa'
+import {Controller, Get, OperationId, Route, Tags} from '@tsoa/runtime'
 import {Now} from '../models/now'
 import {NowService} from '../services/nowService'
 

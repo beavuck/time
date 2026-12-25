@@ -7,7 +7,7 @@ import {BeavuckTimeServerError} from '../../errors/beavuckTimeServerError'
 import {CorsError} from '../../errors/corsError'
 import {StatusCodes} from 'http-status-codes'
 import {logger} from '../../config/logger'
-import {ValidateError} from 'tsoa'
+import {ValidateError} from '@tsoa/runtime'
 
 jest.mock('../../config/logger')
 
